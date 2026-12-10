@@ -7,7 +7,7 @@
 
 ## Executive summary
 
-This case study reconstructs a market-research assignment from the user's reported experience at Global Trend, where she was hired in connection with a planned new product and had to work with limited initial information. The described research scope included understanding the paints and coatings market across automotive, naval, and decorative/residential applications.
+This case study reconstructs a market-research assignment from my reported experience at Global Trend, where she was hired in connection with a planned new product and had to work with limited initial information. The described research scope included understanding the paints and coatings market across automotive, naval, and decorative/residential applications.
 
 The original assignment details, research records, final decision, and business outcomes have not yet been supplied. Accordingly, this portfolio version does **not** claim that the analysis below was the original work product or that a market-entry decision was made. Instead, it demonstrates a disciplined approach that could be used to structure such a decision.
 
@@ -21,7 +21,7 @@ The strategic challenge is not simply to estimate which segment is largest. It i
 
 ### Reconstructed context
 
-Based on the user's account:
+Based on my account:
 - The company expected to launch a new product.
 - The user joined with limited information available at the outset.
 - Research scope included paints/coatings applications such as automotive, naval, and decorative/residential.
