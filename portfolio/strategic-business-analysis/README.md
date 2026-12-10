@@ -81,7 +81,7 @@ The following scores are **invented solely for demonstration**. They are not his
 |---|---:|---:|---:|---:|---:|---:|
 | Decorative / residential | 4 | 4 | 4 | 3 | 5 | **3.95 / 5** |
 | Automotive | 4 | 4 | 2 | 2 | 3 | **3.20 / 5** |
-| Naval | 3 | 2 | 2 | 3 | 2 | **2.40 / 5** |
+| Naval | 3 | 2 | 2 | 3 | 2 | **2.45 / 5** |
 
 Calculation: sum of (criterion score × criterion weight). See [segment-screening.csv](./segment-screening.csv).
 
