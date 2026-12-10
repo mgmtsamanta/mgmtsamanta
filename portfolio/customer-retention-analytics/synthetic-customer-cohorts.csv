@@ -1,0 +1,6 @@
+cohort_type,cohort,customers,churned,retained,churn_rate,classification
+engagement,High engagement,300,18,282,0.06,SYNTHETIC_ILLUSTRATIVE
+engagement,Medium engagement,400,48,352,0.12,SYNTHETIC_ILLUSTRATIVE
+engagement,Low engagement,300,66,234,0.22,SYNTHETIC_ILLUSTRATIVE
+service_issue,Unresolved issue,250,60,190,0.24,SYNTHETIC_ILLUSTRATIVE
+service_issue,No unresolved issue,750,72,678,0.096,SYNTHETIC_ILLUSTRATIVE
