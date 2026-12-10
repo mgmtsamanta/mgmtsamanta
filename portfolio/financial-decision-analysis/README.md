@@ -7,7 +7,7 @@
 
 ## Executive summary
 
-The user described experience as a financial advisor at Ativa Investimentos, assessing investor profiles and structuring strategies around objectives, risk appetite, liquidity needs, diversification, capital availability, investment rationale, time horizon, and expected return. She later supported major-account portfolios in a Wealth Management context.
+The user described experience as a financial advisor at Ativa Investimentos, assessing investor profiles and structuring strategies around objectives, risk appetite, liquidity needs, diversification, capital availability, investment rationale, time horizon, and expected return. I later supported major-account portfolios in a Wealth Management context.
 
 This case demonstrates how those decision factors can be translated into a structured suitability conversation and scenario comparison. The investor profiles, amounts, allocations, returns, and portfolio outcomes below are entirely synthetic. They do not represent historical clients, recommendations, or performance.
 
@@ -122,7 +122,7 @@ These categories can have materially different payoff structures, costs, liquidi
 
 All numbers and investor profiles are synthetic. The scenario returns are arbitrary illustrative inputs, not market forecasts or historical returns. No performance claim is made.
 
-To reconstruct the user's real experience more accurately, validate:
+To reconstruct my real experience more accurately, validate:
 - The types of investor profiles and products actually covered.
 - Whether portfolio allocation or product selection was personally owned.
 - The analytical tools and calculations used.
