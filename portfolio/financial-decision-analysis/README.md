@@ -77,9 +77,9 @@ Weighted portfolio outcomes under these assumptions:
 
 | Profile | Stress | Base illustration | Favorable |
 |---|---:|---:|---:|
-| A — Reserve-focused | **2.20%** | **9.70%** | **11.15%** |
-| B — Balanced builder | **-4.40%** | **9.80%** | **15.00%** |
-| C — Long-term growth | **-13.50%** | **9.40%** | **20.15%** |
+| A — Reserve-focused | **2.90%** | **9.90%** | **12.10%** |
+| B — Balanced builder | **-7.20%** | **9.80%** | **15.90%** |
+| C — Long-term growth | **-16.90%** | **9.70%** | **19.50%** |
 
 These figures are calculated as the sum of each allocation weight multiplied by the assumed return for that asset bucket. They exclude taxes, fees, inflation, rebalancing, cash flows, and path dependency.
 
