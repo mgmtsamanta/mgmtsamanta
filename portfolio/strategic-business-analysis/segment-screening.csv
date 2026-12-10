@@ -1,0 +1,4 @@
+segment,product_market_fit,opportunity,channel_access,competitive_environment,validation_feasibility,weighted_score,classification
+Decorative / residential,4,4,4,3,5,3.95,SYNTHETIC_ILLUSTRATIVE
+Automotive,4,4,2,2,3,3.20,SYNTHETIC_ILLUSTRATIVE
+Naval,3,2,2,3,2,2.40,SYNTHETIC_ILLUSTRATIVE
