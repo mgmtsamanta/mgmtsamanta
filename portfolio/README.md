@@ -11,13 +11,23 @@ This workspace presents selected business, finance, customer experience, data, a
 - Protect confidential information; use public, synthetic, or properly anonymized data.
 - Prefer clear recommendations and measurable success criteria over tool lists.
 
+## Published case studies
+
+| Project | Current state | Evidence and files |
+| --- | --- | --- |
+| [Strategic Business Analysis](./strategic-business-analysis/) | Reconstructed experience + synthetic weighted screening | Case study and segment-screening CSV |
+| [Customer Retention Analytics](./customer-retention-analytics/) | Reconstructed business question + synthetic cohort analysis | Case study and synthetic cohort CSV |
+| [Financial Decision Analysis](./financial-decision-analysis/) | Reconstructed capability + synthetic portfolio scenarios | Case study and allocation/scenario CSV |
+
+All synthetic figures are explicitly labeled and must be replaced with verified evidence before being described as historical outcomes.
+
 ## Case study roadmap
 
 | Priority | Project | What it demonstrates | Suggested deliverables |
 | --- | --- | --- | --- |
-| 1 | Strategic Business Analysis | Structured problem-solving and executive recommendations | Problem brief, market/option analysis, recommendation deck |
-| 2 | Customer Retention Analytics | Churn analysis, CX metrics, and operational improvement | Synthetic dataset, KPI dashboard, action plan |
-| 3 | Financial Decision Analysis | Risk, liquidity, diversification, and scenario reasoning | Assumptions sheet, scenario model, decision memo |
+| 1 | Strategic Business Analysis | Published — validation and refinement pending | Reconstructed market-entry case, synthetic weighted screening |
+| 2 | Customer Retention Analytics | Published — validation and refinement pending | Synthetic cohort data, churn diagnosis, retention action plan |
+| 3 | Financial Decision Analysis | Published — validation and refinement pending | Synthetic investor profiles, allocations, scenario analysis |
 | 4 | AI Business Transformation | Connecting business objectives to AI opportunities | Opportunity matrix, business case, implementation roadmap |
 | 5 | LLM Evaluation Framework | Evaluation design and model-quality assessment | Rubric, sample test set, scoring analysis |
 | 6 | Data Quality & Localization | Brazilian Portuguese linguistic and dataset QA | QA checklist, issue taxonomy, sample annotation |
