@@ -1,0 +1,13 @@
+profile,asset_bucket,allocation,stress_return,base_illustration_return,favorable_return,classification
+A - Reserve-focused,Cash / daily liquidity,0.35,0.08,0.10,0.10,SYNTHETIC_ILLUSTRATIVE
+A - Reserve-focused,Fixed income / high quality,0.55,0.04,0.10,0.12,SYNTHETIC_ILLUSTRATIVE
+A - Reserve-focused,Diversified equities,0.05,-0.30,0.10,0.25,SYNTHETIC_ILLUSTRATIVE
+A - Reserve-focused,Diversifiers / other exposures,0.05,-0.12,0.08,0.15,SYNTHETIC_ILLUSTRATIVE
+B - Balanced builder,Cash / daily liquidity,0.15,0.08,0.10,0.10,SYNTHETIC_ILLUSTRATIVE
+B - Balanced builder,Fixed income / high quality,0.45,0.04,0.10,0.12,SYNTHETIC_ILLUSTRATIVE
+B - Balanced builder,Diversified equities,0.30,-0.30,0.10,0.25,SYNTHETIC_ILLUSTRATIVE
+B - Balanced builder,Diversifiers / other exposures,0.10,-0.12,0.08,0.15,SYNTHETIC_ILLUSTRATIVE
+C - Long-term growth,Cash / daily liquidity,0.05,0.08,0.10,0.10,SYNTHETIC_ILLUSTRATIVE
+C - Long-term growth,Fixed income / high quality,0.25,0.04,0.10,0.12,SYNTHETIC_ILLUSTRATIVE
+C - Long-term growth,Diversified equities,0.55,-0.30,0.10,0.25,SYNTHETIC_ILLUSTRATIVE
+C - Long-term growth,Diversifiers / other exposures,0.15,-0.12,0.08,0.15,SYNTHETIC_ILLUSTRATIVE
