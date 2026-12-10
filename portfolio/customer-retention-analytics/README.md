@@ -7,7 +7,7 @@
 
 ## Executive summary
 
-The user previously described exploratory research into a sudden increase in churn rate at Ativa Investimentos. The historical data, period, churn definition, root cause, actions, and outcome have not been provided. This case therefore reconstructs the business question and creates a separate synthetic dataset to demonstrate a practical diagnostic workflow.
+I previously conducted exploratory research into a sudden increase in churn rate at Ativa Investimentos. The underlying records and outcome details are not currently available for publication. The historical data, period, churn definition, root cause, actions, and outcome have not been provided. This case therefore reconstructs the business question and creates a separate synthetic dataset to demonstrate a practical diagnostic workflow.
 
 In the synthetic example, 1,000 customer accounts are observed over a defined illustrative period. The overall churn rate is 12%. The highest illustrative churn appears in the low-engagement segment (22%) and among customers with unresolved service issues (24%). These patterns are intentionally constructed for demonstration; they are not findings about Ativa Investimentos or its customers.
 
