@@ -5,7 +5,7 @@ Petrol #1E4A5F | Gray #68737D
 Montserrat SemiBold / Regular
 -->
 
-<div align="center">
+<div align="center">\n\n<img src="./assets/profile-banner.svg" alt="Samanta — Business Strategy and AI Transformation" width="100%" />
 
 # SAMANTA | AI & STRATEGY
 
@@ -15,7 +15,7 @@ Montserrat SemiBold / Regular
 
 Connecting business strategy, financial intelligence, data, and artificial intelligence to solve complex business problems.
 
-[Portfolio](#portfolio) · [Expertise](#expertise) · [Approach](#how-i-work) · [Português](#versão-em-português)
+[Portfolio](#portfolio) · [Expertise](#expertise) · [Approach](#how-i-work) · [Português](#versão-em-português)\n\n[Strategic Business Analysis](./portfolio/strategic-business-analysis/) · [Customer Retention Analytics](./portfolio/customer-retention-analytics/) · [Financial Decision Analysis](./portfolio/financial-decision-analysis/)
 
 ![Business Strategy](https://img.shields.io/badge/Business%20Strategy-0B1F33?style=flat-square)
 ![Project Management](https://img.shields.io/badge/Project%20Management-1E4A5F?style=flat-square)
