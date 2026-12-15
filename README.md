@@ -87,7 +87,7 @@ Explore the [portfolio workspace](./portfolio/README.md) and use the [case study
 I welcome conversations about business strategy, project leadership, financial and operational analysis, customer experience, AI transformation, and AI data quality.
 
 - GitHub: [@mgmtsamanta](https://github.com/mgmtsamanta)
-- LinkedIn: (https://www.linkedin.com/in/samantaconceicao/)
+- LinkedIn: https://www.linkedin.com/in/samantaconceicao/
 
 ---
 
