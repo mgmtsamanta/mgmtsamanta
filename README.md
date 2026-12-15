@@ -5,7 +5,7 @@ Petrol #1E4A5F | Gray #68737D
 Montserrat SemiBold / Regular
 -->
 
-<div align="center">\n\n<img src="./assets/profile-banner.svg" alt="Samanta Conceição — Business Strategy and AI Transformation" width="100%" />
+<div align="center"><img src="./assets/profile-banner.svg" alt="Samanta Conceição — Business Strategy and AI Transformation" width="100%" />
 
 # SAMANTA CONCEIÇÃO | AI & STRATEGY
 
