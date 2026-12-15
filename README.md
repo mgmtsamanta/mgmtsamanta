@@ -5,9 +5,9 @@ Petrol #1E4A5F | Gray #68737D
 Montserrat SemiBold / Regular
 -->
 
-<div align="center">\n\n<img src="./assets/profile-banner.svg" alt="Samanta — Business Strategy and AI Transformation" width="100%" />
+<div align="center">\n\n<img src="./assets/profile-banner.svg" alt="Samanta Conceição — Business Strategy and AI Transformation" width="100%" />
 
-# SAMANTA | AI & STRATEGY
+# SAMANTA CONCEIÇÃO | AI & STRATEGY
 
 ### Business Strategy × AI Transformation
 
@@ -28,7 +28,7 @@ Connecting business strategy, financial intelligence, data, and artificial intel
 
 ## Professional profile
 
-I bring **20+ years of cross-industry experience** across business operations, finance, customer experience, process improvement, and leadership, combined with hands-on work in AI data operations and language-model evaluation.
+I bring **20+ years of cross-industry experience** in business operations, finance, customer experience, process improvement, and leadership, plus hands-on work in AI data operations and language-model evaluation.
 
 My work sits at the intersection of business needs and technology: framing ambiguous problems, structuring analysis, translating findings into practical recommendations, and supporting the development and evaluation of AI systems grounded in real-world context.
 
@@ -97,26 +97,26 @@ I welcome conversations about business strategy, project leadership, financial a
 
 Conecto estratégia de negócios, inteligência financeira, dados e inteligência artificial para estruturar problemas complexos e transformá-los em análises, recomendações e soluções práticas.
 
-Reúno **mais de 20 anos de experiência multidisciplinar** em operações, finanças, experiência do cliente, melhoria de processos e liderança, além de experiência prática em operações de dados para IA e avaliação de modelos de linguagem.
+Reúno **mais de 20 anos de experiência multidisciplinar** em operações, finanças, experiência do cliente, melhoria de processos e liderança, além de experiência prática em operações de dados para IA e na avaliação de modelos de linguagem.
 
 ### Áreas de atuação
 
 - Estratégia de negócios, análise e resolução estruturada de problemas.
-- Gestão de projetos, stakeholders e melhoria de processos.
+- Gestão de projetos, de stakeholders e de melhoria de processos.
 - Análise financeira, investimentos e avaliação de cenários.
 - Experiência do cliente, retenção e indicadores de desempenho.
-- Avaliação de LLMs, qualidade de respostas e engenharia de prompts.
+- Avaliação de LLMs, qualidade das respostas e engenharia de prompts.
 - Anotação, localização e controle de qualidade de dados em português brasileiro.
 
 ### Meu método
 
 Enquadrar o problema. Organizar evidências. Analisar alternativas. Recomendar ações. Medir resultados.
 
-Este portfólio reúne estudos de caso, frameworks e demonstrações. Estudos reconstruídos e projetos com dados sintéticos serão identificados de forma transparente, sem divulgar informações confidenciais de clientes ou empregadores.
+Este portfólio reúne estudos de caso, frameworks e demonstrações. Estudos reconstruídos e projetos com dados sintéticos serão identificados de forma transparente, sem divulgar informações confidenciais de clientes ou de empregadores.
 
 <div align="center">
 
-**SAMANTA | AI & STRATEGY**
+**SAMANTA CONCEIÇÃO | AI & STRATEGY**
 
 <sub>Business thinking · Data-driven decisions · Human-centered AI</sub>
 
