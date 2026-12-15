@@ -91,8 +91,6 @@ I welcome conversations about business strategy, project leadership, financial a
 
 ---
 
-## Versão em português
-
 ### Estratégia de Negócios × Transformação com IA
 
 Conecto estratégia de negócios, inteligência financeira, dados e inteligência artificial para estruturar problemas complexos e transformá-los em análises, recomendações e soluções práticas.
